@@ -26,4 +26,4 @@ Note: Content inside is automatically centered. However, any CSS that you add to
 5. Once you are done, make sure that the `Is public` checkbox is checked inside the `Display Options` section.
 Note: Any chosen templates are ignored.
 
-6. Finally, click save and the modal will be live!
+6. Finally, click save and the modal will be live! Go to a segment from the program you've chosen, and move your mouse upward from the center to your address bar to trigger it.
