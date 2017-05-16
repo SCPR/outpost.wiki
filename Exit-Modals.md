@@ -19,6 +19,7 @@ The current slugs are:
 * offramp
 * take-two
 * the-frame
+* **default** (default if a program modal doesn't exist)
 
 4. To change the contents of the modal, use the Content editor just as you would for a flatpage.
 Note: Content inside is automatically centered. However, any CSS that you add to the `head` or `tail` sections can still be applied.
@@ -27,3 +28,14 @@ Note: Content inside is automatically centered. However, any CSS that you add to
 Note: Any chosen templates are ignored.
 
 6. Finally, click save and the modal will be live! Go to a segment from the program you've chosen, and move your mouse upward from the center to your address bar to trigger it.
+
+## Priority
+
+Modal's are shown based on the following priority (from highest to lowest)
+1. Pledge Drive Modal
+2. Program Modal
+3. Default Modal (The Short List)
+
+* The pledge drive modal appears on all program segment pages if enabled at the time of a pledge drive.
+* If there is no pledge drive, and a program does not have a published modal, it will default to a published default modal.
+* If no modals exist or are published, no modal will appear.
