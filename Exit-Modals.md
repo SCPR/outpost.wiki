@@ -1,0 +1,29 @@
+## General Information
+Exit modals are boxes that appear once your mouse leaves the top of your browser's viewport, or if a page is scrolled quickly upward in mobile. They are usually appeals to either sign up for a relevant newsletter or present a pledge link. In outpost, exit modals are flatpages with a specific URL pattern. For example, the exit modal for the Frame would have the following path:
+
+> exit-modal/the-frame
+
+Note: Flatpages can only be triggered on program segment pages.
+
+## How to Build an Exit Modal in Outpost
+
+1. On the Navigation Bar, click the Navigation icon -> Flatpages
+2. Search if the exit modal already exists by searching for `exit-modal` in the search bar
+3. If it doesn't exist yet, you can create one by creating a new flatpage and giving it a path with the following format:
+
+> exit-modal/{insert the program's slug here}.
+
+The current slugs are:
+* airtalk
+* filmweek
+* offramp
+* take-two
+* the-frame
+
+4. To change the contents of the modal, use the Content editor just as you would for a flatpage.
+Note: Content inside is automatically centered. However, any CSS that you add to the `head` or `tail` sections can still be applied.
+
+5. Once you are done, make sure that the `Is public` checkbox is checked inside the `Display Options` section.
+Note: Any chosen templates are ignored.
+
+6. Finally, click save and the modal will be live!
